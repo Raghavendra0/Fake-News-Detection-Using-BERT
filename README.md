@@ -51,10 +51,7 @@ cd Fake-News-Detection-Using-BERT
      Install Dependencies
        pip install -r requirements.txt
 
- Streamlit UI
-![Streamlit UI](screenshots/streamlit_ui.png)
- FastAPI Swagger API
-![FastAPI Docs](screenshots/api_docs.png)
+
 
     
 
